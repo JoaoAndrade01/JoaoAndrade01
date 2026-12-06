@@ -34,7 +34,7 @@ Grande parte do meu trabalho acontece em repositórios privados na **Dynatest En
 - **Contagem de tráfego com câmeras (em produção):** processo BPMN, hardware em campo, aplicativos Power Apps + SharePoint, upload automatizado via PowerShell/Microsoft Graph e protótipo web em ASP.NET Core.
 - **Orquestração e saneamento de dados:** monitoramento automatizado de diários oficiais com Apache Airflow + Docker (Ro-DOU) e pipelines em Python na API do Notion com simulação prévia e auditoria em CSV.
 - **Arquitetura de IA e dados internos:** estrutura multiagente com memória versionada e modelagem de base PostgreSQL (25 tabelas e testes automatizados) para assistente virtual de acompanhamento de projetos.
-- **Produtos e ferramentas internas:** sistema de consulta de atestados para Licitações, formulários digitais de campo (KoboToolbox) e executáveis em Python para equipes não técnicas.
+- **Produtos e ferramentas internas:** aplicação web corporativa de consulta de atestados e profissionais (com busca avançada e pesquisa em PDFs/imagens convertidos em texto pesquisável), formulários digitais de campo (KoboToolbox) e executáveis em Python para equipes não técnicas.
 
 ---
 
